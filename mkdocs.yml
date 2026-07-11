@@ -1,0 +1,10 @@
+site_name: Myechoes
+
+theme:
+  name: material
+
+nav:
+  - 首页: index.md
+  - 学习笔记: notes.md
+  - 项目记录: projects.md
+  - 个人随笔: blog.md
